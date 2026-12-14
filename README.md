@@ -22,9 +22,17 @@ Website ini adalah personal portfolio interaktif yang menampilkan profil, pengal
 - Smooth scrolling navigation  
 
 ## ⚙️ Setup Instructions
-1. Clone repository ini  
+1. Clone repository ini dan masuk ke folder project:
    ```bash
    git clone https://github.com/username/portfolio.git
+   cd portfolio
+   ```
+2. Jalankan secara lokal menggunakan `npx serve .` (membutuhkan Node.js):
+   ```bash
+   npx serve .
+   ```
+   Lalu buka URL yang muncul di terminal (biasanya `http://localhost:3000`).  
+   > **Catatan:** Jangan membuka file HTML langsung lewat `file://` karena project ini menggunakan Clean URLs (`"cleanUrls": true` di `vercel.json`, misalnya `/views/detail-pt-pal`), sehingga perlu dijalankan lewat web server lokal seperti `npx serve .`.
 
 ## 🤖 AI Support Explanation
 Project ini dikembangkan dengan dukungan **AI Assistant** untuk:  
